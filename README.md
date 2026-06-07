@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mrinal Manjhi 👋
 
-<!--
-**Mrinal-Manjhi/Mrinal-Manjhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE (Cyber Security) Student
 
-Here are some ideas to get you started:
+💻 Learning Python, GitHub and Cyber Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in AI, Machine Learning and Ethical Hacking
+
+## 🛠️ Skills
+- Python (Beginner)
+- Linux Basics
+- Networking Basics
+- GitHub
+- Cyber Security Fundamentals
+
+## 🌱 Currently Learning
+- Python Programming
+- Machine Learning
+- Malware Analysis
+- AI Security
+
+## 📌 Goals
+- Build Real-World Projects
+- Participate in Hackathons
+- Improve Cyber Security Skills
